@@ -1,0 +1,3 @@
+000000AA1 20261106 entry-exit info: entered: fifth consecutive qualifying settlement day
+000000AA1 20261112 entry-exit info: aggregate-fail-days: count=5 listed settlement days in a row with aggregate fails above zero, ending on this date (aggregate days; Rule 203(b)(3)'s 13 days apply to each clearing participant, which this file cannot show)
+000000AA1 20261113 entry-exit info: exited: fifth consecutive settlement day that counts toward exit; reading used: strict-below

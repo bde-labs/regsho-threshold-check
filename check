@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t .
+for s in clean bad; do
+  status=0
+  out=$(python3 -B -m regsho_threshold_check --calendar samples/calendar.txt --shares "samples/$s/shares.json" --stated "samples/$s/stated.json" "samples/$s/ftd.txt") || status=$?
+  [ "$out" = "$(cat "samples/$s/expected.txt")" ]
+  if [ "$s" = clean ]; then [ "$status" -eq 0 ]; else [ "$status" -eq 1 ]; fi
+done
+status=0
+python3 -B -m regsho_threshold_check --shares samples/clean/shares.json samples/clean/ftd.txt > /dev/null 2>&1 || status=$?
+[ "$status" -eq 2 ]
+[ -z "$(find . \( -name __pycache__ -o -name '*.pyc' \) -print)" ]
