@@ -1,0 +1,18 @@
+000000AA1 20261105 stated-compare error: listed-too-early: stated entry 20261105 is before computed entry 20261106
+000000AA1 20261106 entry-exit info: entered: fifth consecutive qualifying settlement day
+000000AA1 20261112 entry-exit info: aggregate-fail-days: count=5 listed settlement days in a row with aggregate fails above zero, ending on this date (aggregate days; Rule 203(b)(3)'s 13 days apply to each clearing participant, which this file cannot show)
+000000AA1 20261113 entry-exit info: exited: fifth consecutive settlement day that counts toward exit; reading used: strict-below
+000000AA1 20261113 stated-compare error: delisted-too-late: stated exit 20261116 is after computed exit 20261113
+000000CC3 20261103 ftd-parse error: duplicate-record: second record for this CUSIP and settlement date
+000000CC3 20261103 entry-exit info: not-evaluated: entry and exit not computed because of errors for this CUSIP
+000000DD4 20261106 entry-exit info: entered: fifth consecutive qualifying settlement day
+000000DD4 20261106 stated-compare error: listed-never: computed entry 20261106 has no stated listing period
+000000DD4 20261109 entry-exit warn: boundary-ambiguous: fails 10000 equal the level for 1000000 shares outstanding; qualifying under strict-below, toward exit under not-exceed; reading used: strict-below
+000000DD4 20261110 entry-exit warn: boundary-ambiguous: fails 10000 equal the level for 1000000 shares outstanding; qualifying under strict-below, toward exit under not-exceed; reading used: strict-below
+000000DD4 20261116 entry-exit info: aggregate-fail-days: count=7 listed settlement days in a row with aggregate fails above zero, ending on this date (aggregate days; Rule 203(b)(3)'s 13 days apply to each clearing participant, which this file cannot show)
+000000DD4 20261117 entry-exit info: exited: fifth consecutive settlement day that counts toward exit; reading used: strict-below
+000000EE5 20261121 ftd-parse error: date-not-in-calendar: settlement date is not in the calendar
+000000EE5 20261121 entry-exit info: not-evaluated: entry and exit not computed because of errors for this CUSIP
+000000FF6 20261110 stated-compare error: listed-unsupported: stated listing period from 20261110 has no computed listing period
+000000GG7 20261102 qualify-day error: missing-shares: no shares-outstanding entry on or before this date
+000000GG7 20261102 entry-exit info: not-evaluated: entry and exit not computed because of errors for this CUSIP
